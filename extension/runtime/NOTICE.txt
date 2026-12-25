@@ -1,4 +1,4 @@
-CommentFlip 3.2.0 · Сторонние компоненты / Third-party components
+CommentFlip 3.2.1 · Сторонние компоненты / Third-party components
 
 IndexTeam / bilibili, Index-Translate-2B.Q4_K_M.gguf
 Apache License 2.0, см. Index-Translate-LICENSE.txt.

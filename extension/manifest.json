@@ -2,7 +2,8 @@
   "manifest_version": 3,
   "name": "CommentFlip — перевод комментариев для YouTube",
   "short_name": "CommentFlip",
-  "version": "3.2.0",
+  "version": "3.2.1",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApqkfKzULtpiDeW4Bin5jfPIvVdsExoqdYToF5eop+GTCUXleupxiB5cD4lJEIGo0jlf1nu+JMoqRpsbSdrWuxa9EtQBFX/FkOJzjRzJK8+0y1D+dvHaBNe7YItmmVHmxvbSIVKTWbz/QGUZz0TzvNMAV8a8sFb23ui2Yce5aie5XRcLQfQWVPwKq2qyWARpjvsMrgK6Pi9y9a69CTFcwldIZxwRtr/M7OOsrfCKLdisrG2Ni7hV1wdfYSRhcWm0sGDiKQzHo1tfdJUE5E+QkDsbUWrIlufTKg57DYD4axE0K3+2cwQphQ+FwE30pVrzPBRZAAI6Wkpa1kULSwYMibwIDAQAB",
   "description": "Переводите свои комментарии и ответы прямо в поле ввода под видео и в Shorts. Оригинал можно вернуть до следующей правки.",
   "minimum_chrome_version": "120",
   "icons": {

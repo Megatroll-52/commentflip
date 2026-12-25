@@ -1,6 +1,6 @@
 # CommentFlip
 
-[English](README.en.md) · [Скачать CommentFlip 3.2.0](https://github.com/Megatroll-52/commentflip/releases/download/v3.2.0/CommentFlip-3.2.0.zip) · [Данные и разрешения](docs/privacy.md)
+[English](README.en.md) · [Скачать CommentFlip 3.2.1](https://github.com/Megatroll-52/commentflip/releases/download/v3.2.1/CommentFlip-3.2.1.zip) · [Данные и разрешения](docs/privacy.md)
 
 Переводите **свои комментарии и ответы на YouTube** прямо в поле ввода. Напишите текст, нажмите **Перевести** рядом с GIF и проверьте результат перед публикацией. Кнопка **Вернуть оригинал** доступна, пока вы не изменили перевод.
 
@@ -10,12 +10,12 @@
 
 ## Установка в Chrome на компьютере
 
-1. [Скачайте архив](https://github.com/Megatroll-52/commentflip/releases/download/v3.2.0/CommentFlip-3.2.0.zip) и распакуйте его. После установки не удаляйте папку `CommentFlip`.
+1. [Скачайте архив](https://github.com/Megatroll-52/commentflip/releases/download/v3.2.1/CommentFlip-3.2.1.zip) и распакуйте его. После установки не удаляйте папку `CommentFlip`.
 2. Откройте `chrome://extensions/` и включите **Режим разработчика**.
 3. Нажмите **Загрузить распакованное расширение** и выберите папку `CommentFlip` с файлом `manifest.json`.
 4. Обновите страницу YouTube и начните писать комментарий под видео или в Shorts.
 
-[Как обновить расширение вручную](extension/Установка.txt)
+**Переходите с 3.2.0?** Отключите старую копию и установите 3.2.1 в отдельную папку. У неё постоянный ID. Для локального ИИ один раз понадобится заново скачать модель. [Подробнее об обновлении](extension/Установка.txt)
 
 ## Выбор режима
 

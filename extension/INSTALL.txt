@@ -1,11 +1,18 @@
-CommentFlip 3.2.0 — desktop Chrome
+CommentFlip 3.2.1 — desktop Chrome
 https://github.com/Megatroll-52/commentflip
 
-1. Unzip CommentFlip-3.2.0.zip into a permanent folder.
+1. Unzip CommentFlip-3.2.1.zip into a permanent folder.
 2. Open chrome://extensions/ and enable Developer mode.
 3. Click Load unpacked and select CommentFlip, the folder with manifest.json.
    If using the repository, choose the extension folder.
 4. Reload your YouTube tabs. Keep the unpacked files in place.
+
+Upgrading from 3.2.0 or earlier
+Disable the old copy and keep its folder for rollback. Install 3.2.1 in a
+separate folder as described above. Older IDs depended on the folder.
+The new ID has separate settings and storage. To use Local AI, download
+the model once more (1.31 GB). To roll back, disable the new copy,
+enable the old one and refresh YouTube. Keep only one copy enabled.
 
 Write a comment or reply on a YouTube video or Short. Click Перевести
 (Translate) beside GIF. Use EN to change the target language. Press the
@@ -29,6 +36,13 @@ https://github.com/Megatroll-52/commentflip/blob/main/docs/privacy.md
 If no English translation is ready within 5 seconds the draft is kept.
 Always check meaning, names and numbers before posting.
 
-To update, replace files in the same folder and click Reload in
-chrome://extensions/. Then refresh YouTube. Save open drafts first.
+Updating or moving an unpacked copy starting with 3.2.1
+Stable extension ID: dcbnodbbhicaapojeeebafipkkgikmii
+Save your drafts first. Do not uninstall the extension as this can clear
+its data. To update, replace the files in place and click Reload on
+chrome://extensions/. To move, first extract the new copy to its new
+location. In the same Chrome profile, click Load unpacked and select that
+folder. Check the ID and path in the extension details. Refresh YouTube.
+Settings and the same model are retained within that profile under the
+same ID. Other Chrome profiles and devices have separate storage.
 Free for personal non-commercial use. See LICENSE.txt and runtime/NOTICE.txt.

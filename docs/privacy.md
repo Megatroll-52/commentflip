@@ -1,4 +1,4 @@
-# Данные и разрешения · CommentFlip 3.2.0
+# Данные и разрешения · CommentFlip 3.2.1
 
 [English](#privacy-and-permissions) · [Главная](../README.md)
 
