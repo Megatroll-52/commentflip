@@ -1,0 +1,44 @@
+CommentFlip
+Copyright (c) 2026 Megatroll-52
+
+Условия бесплатного личного использования
+
+Вы можете бесплатно скачивать, устанавливать и запускать CommentFlip на
+своих устройствах для личного некоммерческого использования. Можно хранить
+личную резервную копию. Сохраняйте уведомления об авторстве и условиях
+использования. Вы можете делиться ссылкой на официальный репозиторий.
+
+Других разрешений на авторский код, документацию и материалы проекта
+эта лицензия не предоставляет. В частности, для переработки, коммерческого
+использования, продажи, публикации копий или распространения изменённых
+или неизменённых версий требуется отдельное разрешение правообладателя.
+
+Эти условия не ограничивают права, которые нельзя исключить по закону,
+и права, предусмотренные условиями GitHub для публичного репозитория,
+включая просмотр и создание форка на GitHub. Сторонние компоненты и
+загружаемая отдельно модель сохраняют собственные лицензии. См. runtime/NOTICE.txt
+в папке расширения и тексты лицензий рядом с ним.
+
+Программа предоставляется как есть без гарантий в той мере, в какой это
+допускает закон. Проверяйте перевод перед публикацией.
+
+Free personal use terms
+
+You may download, install and run CommentFlip free of charge on your
+devices for personal, non-commercial use. You may keep a personal backup.
+Keep the copyright and license notices intact. You may share a link to
+the official repository.
+
+This license grants no other rights to the original project code,
+documentation or media. In particular, modification, commercial use,
+sale, republication or distribution of modified or unmodified copies
+requires separate permission from the copyright holder.
+
+These terms do not limit rights that cannot be excluded by law or rights
+under GitHub's terms for public repositories, including viewing and forking
+on GitHub. Third-party components and the separately downloaded model retain
+their own licenses. See runtime/NOTICE.txt in the extension directory and
+the accompanying license files.
+
+The software is provided as is, without warranties to the extent permitted
+by law. Check translations before posting.

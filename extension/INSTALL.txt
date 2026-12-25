@@ -1,0 +1,34 @@
+CommentFlip 3.2.0 — desktop Chrome
+https://github.com/Megatroll-52/commentflip
+
+1. Unzip CommentFlip-3.2.0.zip into a permanent folder.
+2. Open chrome://extensions/ and enable Developer mode.
+3. Click Load unpacked and select CommentFlip, the folder with manifest.json.
+   If using the repository, choose the extension folder.
+4. Reload your YouTube tabs. Keep the unpacked files in place.
+
+Write a comment or reply on a YouTube video or Short. Click Перевести
+(Translate) beside GIF. Use EN to change the target language. Press the
+same button while translating to cancel. Click Вернуть оригинал (Restore
+original) before making a manual edit to undo. You decide when to post.
+
+The controls are in Russian. Базовый (Basic) works immediately.
+For Russian → English, click AI → Скачать (Download) for optional local AI.
+The 1.31 GB model is downloaded separately from Hugging Face and turns on
+automatically. Use Пауза (Pause) and Продолжить (Resume) for the download
+or Удалить (Remove) to clear the installed model.
+
+Local AI can use the video title and the visible comment you are replying
+to. On failure or after 3 seconds the extension falls back to Basic.
+Basic tries Chrome first. If unavailable or unsuccessful it may send
+your draft in parts to MyMemory over HTTPS. Avoid sensitive information.
+The extension does not include the title or parent comment in these
+requests. A cancelled request cannot recall text already sent.
+https://github.com/Megatroll-52/commentflip/blob/main/docs/privacy.md
+
+If no English translation is ready within 5 seconds the draft is kept.
+Always check meaning, names and numbers before posting.
+
+To update, replace files in the same folder and click Reload in
+chrome://extensions/. Then refresh YouTube. Save open drafts first.
+Free for personal non-commercial use. See LICENSE.txt and runtime/NOTICE.txt.

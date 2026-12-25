@@ -1,0 +1,11 @@
+/* In narrow panels, keep the three editing tools together and let the
+   native Cancel/Submit group wrap as a unit. Unmounted boxes stay untouched. */
+[data-yt-translate][data-own-row] + #footer,
+#footer:has(> [data-yt-translate][data-wrap]) {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+[data-yt-translate][data-own-row] + #footer > #buttons,
+#footer:has(> [data-yt-translate][data-wrap]) > #buttons {
+  margin-inline-start: auto;
+}

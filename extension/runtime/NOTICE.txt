@@ -1,0 +1,26 @@
+CommentFlip 3.2.0 · Сторонние компоненты / Third-party components
+
+IndexTeam / bilibili, Index-Translate-2B.Q4_K_M.gguf
+Apache License 2.0, см. Index-Translate-LICENSE.txt.
+Загружается отдельно, по запросу пользователя, без изменения данных.
+https://huggingface.co/IndexTeam/Index-Translate-2B-GGUF/tree/3a0eca6ce931d88d00614d427ab3ed8ff0743902
+SHA-256 044b313d29342bd3b2c77cbb64023ca0d209bd9b3247763f9d162767ef2d746a
+
+@wllama/wllama 4.1.0
+Copyright (c) 2024 Xuan Son NGUYEN. MIT, см. wllama-LICENSE.txt.
+https://github.com/ngxson/wllama
+Для Manifest V3 код модуля и рабочих потоков размещён в отдельных
+локальных файлах. Загрузка кода совместимости из сети отключена.
+
+llama.cpp и ggml в составе wllama.wasm
+Copyright (c) 2023-2026 The ggml authors. MIT, см. llama-LICENSE.txt.
+https://github.com/ggml-org/llama.cpp
+
+English notes
+
+The optional, unmodified Index-Translate model is fetched separately on
+request. The model license and verified download details are listed above.
+wllama 4.1.0 is adapted for Manifest V3. Worker code is packaged as local
+files and network loading of compatibility code is disabled.
+The MIT notices for wllama and the bundled llama.cpp / ggml components
+and the Apache 2.0 model license are included in this directory.
